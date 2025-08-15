@@ -1,0 +1,55 @@
+.rewardCreate{
+    display:grid;
+    height: 470px;
+    background-color: white;
+    place-content: center;
+    color: black;
+  
+   font-family: "Lato", sans-serif;
+   font-style: normal;
+    /* justify-content: center; */
+    /* width: 100vw; */
+    justify-items: center;
+}
+.rowINcreate{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 4rem;
+}
+.creatingACCT, .orderPLACE, .starEARN{
+    width:26vw ;
+    /* border: 1px solid black; */
+    text-align: center;
+}
+.borderTHREE, .borderTWO, .borderONE{
+    width: 50px;
+    /* display: grid; */
+    height: 50px;
+    align-items: center;
+    align-content: center;
+    border: 2px solid #008248;
+    border-radius: 50%;
+    text-align: center;
+    margin: 0px auto;
+    background-color: transparent;
+    font-size: 23px;
+    font-weight: bold;
+    color: #008248;
+}
+.rowINcreate p a{
+    color:#008248;
+    text-decoration: underline;
+}
+.boldP{
+    font-size: 17px;
+}
+.rewardCreate h2{
+    font-weight: 50px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.classP{
+    margin-bottom: 3rem;
+    /* line-height: 0px;
+    margin-bottom: 2rem; */
+}

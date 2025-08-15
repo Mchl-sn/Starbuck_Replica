@@ -1,0 +1,117 @@
+.herosection{
+   
+}
+.rowTop{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100vw;
+    justify-items: center;
+    place-items: center;
+    justify-self: center;
+    justify-content: center;
+    /* margin-top: 2rem; */
+    /* padding:  0px 1vw; */
+     background-color: #f3f1e7;
+}
+
+.sideRIGHT{
+    display: flex;
+    flex-wrap: nowrap;
+}
+.sideLEFT{
+  display: grid;
+    flex-wrap: nowrap;
+    width: 32rem;  
+    height: 100%;
+    /* padding: 5rem 7rem; */
+     /* background-color: green; */
+     height:470px;
+      width: 49vw;
+      justify-content: center;
+      place-content: center;
+      place-items: center;
+}
+.innerPad{
+    padding: 0px 7rem;
+}
+.sideLEFT h1{
+    /* text-align: center; */
+    text-align: start;
+    font-family: "Lato", sans-serif;
+    /* padding-left: 7rem;
+    padding-right: 7rem; */
+    color: 
+#1e3932;
+font-weight: 650;
+}
+.innerPad p{
+ 
+}
+.sideRIGHT{
+width: 49vw;
+}
+.sideRIGHT img{
+ width: 49vw;
+    width: 100%;
+    align-self: center;
+    justify-items: center;
+    height:470px ;
+}
+.innerPad button{
+    display: grid;
+ font-size: 16px;
+ font-weight: 600;
+ color: white;
+ width: 100px;
+ height: 35px;
+ border-radius: 20px;
+ background-color: 
+#008248;
+ text-wrap: nowrap;
+ align-content: center;
+ place-content: center;
+}
+.firstp{
+    font-size: 19px;
+       color: 
+#1e3932;
+text-align: start;
+font-size: 19px;
+text-wrap: nowrap;
+}
+.lastp{
+  color: 
+#1e3932;  
+font-size: 16px; 
+}
+.innerPad a{
+    font-size: 15px; 
+    text-decoration: underline;
+    color: 
+#1e3932;  
+}
+.starreward{
+    background-color:#1e3932;
+    display: block;
+    color: white;
+    height: 50px;
+    place-content: center;}
+
+.starreward p{
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 1000;
+    margin-left: 10rem;
+    align-items: start;
+    display: flex;
+}
+.starreward span{
+    font-size: 10px;
+    margin-right: 10px;
+}
+/* .innerPad a:nth-child(1){
+  width: 85px;
+height: 33px;
+background-color: 
+#008248;
+} */
